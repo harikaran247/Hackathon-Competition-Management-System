@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647559625945",
+    "project_id": "hackhub-fd52a",
+    "storage_bucket": "hackhub-fd52a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647559625945:android:22ec767d5bdf87d379d2c8",
+        "android_client_info": {
+          "package_name": "com.example.hackhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU5RutDL4k0dl0ySiPyqpxrPoPCXDECVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

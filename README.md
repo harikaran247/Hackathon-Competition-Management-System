@@ -1,21 +1,157 @@
+# 🚀 Hackathon & Competition Management System
 
-# hackhub_system
+A modern **Flutter + Firebase** application that simplifies hackathon and competition management for students and administrators.
 
-A new Flutter project.
+---
 
-## Getting Started
+## 📌 Features
 
-This project is a starting point for a Flutter application.
+### 👨‍🎓 Student Module
+- User Registration & Login
+- Browse Hackathons & Competitions
+- Event Registration
+- Team Creation & Management
+- Submit Projects
+- Upload Certificates
+- Discover Students
+- Student Profiles
+- Experience Sharing
+- Real-time Chat
+- Notifications
+- Light & Dark Theme
+- Offline / No Internet Detection
 
-A few resources to get you started if this is your first Flutter project:
+### 👨‍💼 Admin Module
+- Admin Dashboard
+- Analytics
+- Create & Manage Events
+- Review Project Submissions
+- Team Management
+- Student Management
+- Certificate Management
+- Announcement Management
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
 
+### Frontend
+- Flutter
+- Dart
+- Material 3
 
+### Backend
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
 
+### State Management
+- Provider
+
+---
+
+## 📱 Screens
+
+- Splash Screen
+- Login & Register
+- Student Dashboard
+- Event Details
+- Team Management
+- Project Submission
+- Student Profile
+- Discover Students
+- Chat System
+- Experience Sharing
+- Admin Dashboard
+- Analytics
+- Event Management
+- Certificate Management
+
+---
+
+## ✨ Key Features
+
+- Secure Authentication
+- Real-time Firestore Updates
+- Responsive UI
+- Light & Dark Theme
+- Professional Material 3 Design
+- Persistent Login
+- Internet Connectivity Monitoring
+- Modern Navigation
+- Admin Analytics
+
+---
+
+## 📂 Project Structure
+
+```
+lib/
+ ├── models/
+ ├── providers/
+ ├── routes/
+ ├── screens/
+ │    ├── admin/
+ │    ├── auth/
+ │    └── student/
+ ├── services/
+ ├── theme/
+ ├── utils/
+ └── widgets/
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone Repository
+
+```bash
+git clone https://github.com/harikaran247/Hackathon-Competition-Management-System.git
+```
+
+### Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### Run Project
+
+```bash
+flutter run
+```
+
+---
+
+## 📸 Application Modules
+
+- Authentication
+- Student Portal
+- Admin Portal
+- Event Management
+- Team Collaboration
+- Project Submission
+- Certificate Management
+- Student Discovery
+- Experience Sharing
+- Real-time Chat
+- Notifications
+
+---
+
+## 👨‍💻 Developed By
+
+**Harikaran J**
+
+B.Tech Information Technology  
+Sri Eshwar College of Engineering
+
+GitHub:
+https://github.com/harikaran247
+
+---
+
+## ⭐ Project
+
+Academic Final-Year Flutter + Firebase Project for Hackathon & Competition Management.
